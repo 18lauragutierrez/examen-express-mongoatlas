@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f8fafc; 
+    color: #334155;
+    padding: 40px 20px;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1000px; 
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #1e293b;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 40px;
+}
+
+h3 {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+input, select {
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #3b82f6;
+}
+
+#btn-submit {
+    grid-column: 1 / -1;
+    background-color: #10b981; 
+    color: white;
+    border: none;
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#btn-submit:hover {
+    background-color: #059669;
+}
+
+.table-container {
+    margin-top: 20px;
+    overflow-x: auto; 
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px; 
+}
+
+th {
+    padding: 10px 15px;
+    text-align: left;
+    color: #94a3b8;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+td {
+    padding: 16px 15px;
+    background-color: #ffffff;
+    border-top: 1px solid #f1f5f9;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+td:first-child {
+    border-left: 1px solid #f1f5f9;
+    border-radius: 8px 0 0 8px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+td:nth-child(2) {
+    color: #64748b;
+    font-size: 13px;
+    max-width: 250px;
+}
+
+td:nth-child(3) {
+    font-family: 'SFMono-Regular', Consolas, monospace;
+    color: #0f172a;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+td:last-child {
+    border-right: 1px solid #f1f5f9;
+    border-radius: 0 8px 8px 0;
+    white-space: nowrap;
+}
+
+.badge {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+}
+
+.btn-edit, .btn-delete {
+    background: white;
+    border: 1px solid #e2e8f0;
+    color: #64748b;
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 4px;
+    transition: all 0.2s;
+}
+
+.btn-edit:hover {
+    border-color: #3b82f6;
+    color: #3b82f6;
+    background: #eff6ff;
+}
+
+.btn-delete:hover {
+    border-color: #ef4444;
+    color: #ef4444;
+    background: #fef2f2;
+}
+
+tr:hover td {
+    background-color: #fafafa;
+    border-color: #cbd5e1;
+}
+
+@media (max-width: 600px) {
+    #form {
+        grid-template-columns: 1fr;
+    }
+}
