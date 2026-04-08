@@ -1,4 +1,4 @@
-const API = "http://localhost:4000/productos";
+const API = "/productos";
 const tabla = document.getElementById("tabla");
 const form = document.getElementById("form");
 const btnSubmit = document.getElementById("btn-submit");
